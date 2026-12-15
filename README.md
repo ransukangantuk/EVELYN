@@ -6,8 +6,6 @@
 
 **Musik & Anime, jadi satu tempat.**
 
-![windows](https://www.readmecodegen.com/api/social-icon?name=windows&size=96&color=%23ffffff) ![android](https://www.readmecodegen.com/api/social-icon?name=android&size=96&color=%23ffffff) ![discord](https://www.readmecodegen.com/api/social-icon?name=discord&size=68&color=%23ffffff)
-
 **[⬇️ DOWNLOAD DI SINI](https://github.com/ransukangantuk/EVELYN/releases/latest)**
 
 </div>
@@ -24,7 +22,7 @@ Nonton anime Jepang **sub Indo** dan baca manga — lengkap dengan library, penc
 Ngobrol bareng pengguna lain — ada stiker, reply dengan warna unik per orang, dan banner profil pengirim.
 
 ## 💻 Versi Windows
-Tampilan desktop yang matang: sidebar rapi, player bar ala Spotify di bawah, dan layar penuh sekali tekan **F11**. Lagu yang kamu putar ikut muncul sebagai status di **Discord** — orang lain bisa lihat apa yang lagi kamu denger atau nonton.
+Tampilan desktop yang matang: sidebar rapi, player bar ala Spotify di bawah, dan layar penuh sekali tekan **F11**.
 
 ## 🤝 Login Sekali, Banyak Perangkat
 Punya HP dan PC? Buka EVELYN di HP, scan kode QR yang tampil di Windows, konfirmasi — langsung masuk. Kode QR cuma berlaku 120 detik dan sekali pakai, jadi aman.
@@ -50,15 +48,18 @@ Punya HP dan PC? Buka EVELYN di HP, scan kode QR yang tampil di Windows, konfirm
 
 **Kenapa pas install muncul peringatan?** — Karena aplikasi belum terdaftar di Play Store / Microsoft Store. Aman selama kamu download langsung dari halaman ini.
 
-**Status Discord-nya nggak muncul?** — Pastikan aplikasi Discord desktop jalan, dan di pengaturan Discord pilihan *Display current activity as status message* diaktifkan.
-
 **EVELYN host video/film sendiri?** — Tidak. Semua konten bersumber dari penyedia publik pihak ketiga. Dukung kreator resmi kapan pun bisa.
 
 ---
 
-<div align="center">
+---
+## UPDATE CHANNEL
 
-![heart](https://www.readmecodegen.com/api/social-icon?name=heart&size=48&color=%23ffffff)
+<img src="https://www.readmecodegen.com/api/social-icon?name=discord&size=28&color=%23ffffff" width="22" align="absmiddle"> <a href="https://discord.gg/v2wUrjUDqh">Discord Information</a>
+
+<img src="https://www.readmecodegen.com/api/social-icon?name=whatsapp&size=28&color=%23ffffff" width="22" align="absmiddle"> <a href="https://whatsapp.com/channel/0029VbBeTAyBA1f1zAdPXk3Z">Whatsapp Channel</a>
+
+<img src="https://www.readmecodegen.com/api/social-icon?name=telegram&size=28&color=%23ffffff" width="22" align="absmiddle"> <a href="https://t.me/evelynmusic">Telegram Channel</a>
 
 **Made with ❤️ by Ran**
 
