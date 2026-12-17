@@ -39,6 +39,8 @@ Punya HP dan PC? Buka EVELYN di HP, scan kode QR yang tampil di Windows, konfirm
 | `app-x86_64-release.apk` | 💻 Emulator di PC |
 | `evelyn-v1.0.1-release.zip` | 📦 Semua APK dijadikan satu |
 
+> **v1.0.2** — Home Screen Widget: widget musik (kontrol player + tema Aesthetic kustom) & widget anime 'Lanjut Nonton' (progress + resume), plus notifikasi episode baru.
+
 > **v1.0.1** — Redesign UI: kartu poster 2:3 ala streaming anime, badge standar, grid Explore rapi.
 
 > Bingung? Ambil **arm64-v8a** — 9 dari 10 HP sekarang ini cocok.
